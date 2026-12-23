@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+.tools/
+.cutora-python.exe
+data/
+__pycache__/
+*.py[cod]
+node_modules/
+references/
+VideoStudio_Codex.zip
+Cutora_AI_Codex.zip

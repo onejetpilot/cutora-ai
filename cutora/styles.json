@@ -1,0 +1,8 @@
+{
+  "punch": {"font":"DejaVu Sans","scale":0.071,"accent":"#FFD35D","bold":-1,"italic":0,"box":1,"outline":5,"words":3,"upper":true,"active":"pop"},
+  "karaoke": {"font":"DejaVu Sans","scale":0.053,"accent":"#6FFFC6","bold":-1,"italic":0,"box":1,"outline":3,"words":5,"upper":false,"active":"color"},
+  "minimal": {"font":"DejaVu Sans","scale":0.042,"accent":"#FFFFFF","bold":0,"italic":0,"box":1,"outline":2,"words":6,"upper":false,"active":false},
+  "bold": {"font":"DejaVu Sans","scale":0.079,"accent":"#FF9072","bold":-1,"italic":0,"box":1,"outline":7,"words":2,"upper":true,"active":"color"},
+  "glass": {"font":"DejaVu Sans","scale":0.055,"accent":"#BCFFA2","bold":-1,"italic":0,"box":3,"outline":9,"words":4,"upper":false,"active":"color"},
+  "cinematic": {"font":"DejaVu Serif","scale":0.057,"accent":"#FFE0AB","bold":0,"italic":-1,"box":1,"outline":2,"words":5,"upper":false,"active":false}
+}
